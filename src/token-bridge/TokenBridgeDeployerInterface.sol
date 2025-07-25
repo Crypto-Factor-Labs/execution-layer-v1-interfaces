@@ -5,11 +5,11 @@ interface TokenBridgeDeployerInterface {
     // In the future
     //function deployMultiChain(address erc20Token, bytes32 refCode) payable external returns (address);
 
-    struct TokenBridgeDeploymentBaseInputs {
+    struct TokenBridgeDeploymentInputs {
         address tokenAddress;
         uint256 initialLiquidity;
     }
 
-    function deployLocalInstance(address erc20Token, bytes32 refCode) payable external returns (address);
-    function upgrade(address erc20Token) external;
+    function deployLocalInstance(TokenBridgeDeploymentInputs bridgeData, bytes32 refCode) payable external returns (address);
+    function upgradeLocalInstance(address erc20Token) external;
 }
