@@ -10,6 +10,6 @@ interface TokenBridgeDeployerInterface {
         uint256 initialLiquidity;
     }
 
-    function deployLocalInstance(TokenBridgeDeploymentInputs bridgeData, bytes32 refCode) payable external returns (address);
+    function deployLocalInstance(TokenBridgeDeploymentInputs calldata bridgeData, bytes32 refCode) payable external returns (address);
     function upgradeLocalInstance(address erc20Token) external returns (address);
 }
