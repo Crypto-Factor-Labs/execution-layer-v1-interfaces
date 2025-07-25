@@ -11,5 +11,5 @@ interface TokenBridgeDeployerInterface {
     }
 
     function deployLocalInstance(TokenBridgeDeploymentInputs bridgeData, bytes32 refCode) payable external returns (address);
-    function upgradeLocalInstance(address erc20Token) external;
+    function upgradeLocalInstance(address erc20Token) external returns (address);
 }
