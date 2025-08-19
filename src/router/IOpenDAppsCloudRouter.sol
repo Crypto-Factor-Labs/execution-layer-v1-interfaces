@@ -12,4 +12,5 @@ interface IOpenDAppsCloudRouter {
     function treasuryDeployer() external view returns (address);
     function vestingDeployer() external view returns (address);
     function distributorDeployer() external view returns (address);
+    function tokenBridgeDeployer() external view returns (address);
 }
